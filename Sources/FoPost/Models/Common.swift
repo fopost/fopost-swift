@@ -286,6 +286,7 @@ public struct Platform: FoPostStringEnum {
   public static let instagramBusiness: Self = "instagram-business"
   public static let facebook: Self = "facebook"
   public static let linkedin: Self = "linkedin"
+  public static let linkedinPage: Self = "linkedin-page"
   public static let tiktok: Self = "tiktok"
   public static let youtube: Self = "youtube"
   public static let bluesky: Self = "bluesky"
@@ -317,7 +318,8 @@ public struct Platform: FoPostStringEnum {
 
   /// Every value the SDK knows about at this version.
   public static let known: [Self] = [
-    .twitter, .instagram, .instagramBusiness, .facebook, .linkedin, .tiktok, .youtube, .bluesky,
+    .twitter, .instagram, .instagramBusiness, .facebook, .linkedin, .linkedinPage, .tiktok, .youtube,
+    .bluesky,
     .threads, .mastodon, .lemmy, .pinterest, .snapchat, .telegram, .twitch, .discord, .slack, .reddit, .tumblr,
     .dribbble, .mewe, .devto, .hashnode, .medium, .substack, .googleBusiness, .kick, .listmonk,
     .wordpress, .nostr, .whop, .skool, .whatsapp,

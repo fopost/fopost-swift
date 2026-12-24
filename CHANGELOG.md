@@ -4,6 +4,7 @@
 
 ### Added
 
+- Added: `Platform.linkedinPage`.
 - Added: `client.designs`: `list`, `create`, `get`, `update` and `restoreVersion` (both return
   `DesignSaveResult`, the design plus the saved version), `delete`, `versions`, `duplicate`,
   `export`, `bulk`, `posts`, `textToSlides` and `fromPost`. The design document is a
