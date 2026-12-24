@@ -4,6 +4,11 @@ import XCTest
 @testable import FoPost
 
 final class WhatsappTests: XCTestCase {
+  func testLinkedinPageIsOnThePlatformList() {
+    XCTAssertEqual(Platform.linkedinPage.rawValue, "linkedin-page")
+    XCTAssertTrue(Platform.known.contains(.linkedinPage))
+  }
+
   func testWhatsappIsOnThePlatformList() {
     XCTAssertEqual(Platform.whatsapp.rawValue, "whatsapp")
     XCTAssertEqual(Platform(rawValue: "whatsapp"), .whatsapp)
